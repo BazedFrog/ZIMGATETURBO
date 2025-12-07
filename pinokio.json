@@ -1,0 +1,6 @@
+{
+  "version": "3.4.0",
+  "title": "Z-Image-Turbo",
+  "description": "High-quality text-to-image generation with 6B parameter model. Supports bilingual prompts (English & Chinese). Low VRAM mode available.",
+  "icon": "icon.png"
+}

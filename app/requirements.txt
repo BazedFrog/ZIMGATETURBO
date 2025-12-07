@@ -1,0 +1,8 @@
+gradio>=4.0.0
+git+https://github.com/huggingface/diffusers
+transformers>=4.40.0
+accelerate>=0.30.0
+safetensors
+sentencepiece
+hf_xet
+gguf
